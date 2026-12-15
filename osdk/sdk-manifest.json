@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-791-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic7911",
+  "ontologySha256": "f442ba825a2b151042f9a07fcad8af28e69430c0c59fe8cda10be06a4406580b",
+  "ontologyMetadataSha256": "d393f87804aeb3ec62013eb8b8e601cf314feea47614eb2678f115e6d0906347",
+  "sdkTreeSha256": "976d51499567e79144418172823fdd5e9e5bf978af9584ba7e94f23ad82d15e7",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "11c640f5c059f77b0e98d71e58af43ea50b55c02b40cfd96f59729c37dc02e7a"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "474039ee9cc669cdf9858b247d6972534999077b6d2742096bd7cfb62f5ed9d3"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "5bdd7f79f651ee0aa505f408349b6c3f9a0b888ac4d0c8643b6aee53d1470872"
+    },
+    {
+      "path": "sdk/ontology/actions/completeReconciliation.ts",
+      "sha256": "5ab11e837430a6f4b6ac1b30773c6036a83e9fa162d2c20228af35b3ae73687d"
+    },
+    {
+      "path": "sdk/ontology/actions/grantBookingAuthority.ts",
+      "sha256": "6d30f37ca83ce2c25b044108d1ac8f7b612822436ef3dddb1515781666201e33"
+    },
+    {
+      "path": "sdk/ontology/actions/recomputeSettlementAmount.ts",
+      "sha256": "72d8820d5da993e0ee15623e0571e5e4041cdb3702a5938ede113a0f1e3fac79"
+    },
+    {
+      "path": "sdk/ontology/actions/recordComplianceAudit.ts",
+      "sha256": "c2a65af4a46c0775e90d66cb6795b3e1a75a16440bd5f809bd09c2ae4ca62338"
+    },
+    {
+      "path": "sdk/ontology/actions/stageItineraryForConfirmation.ts",
+      "sha256": "584c451a86a77ce1edfd2336af77ddbd6a3ef311780337129c0ac8829485bf3a"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "d0762e85f47415086dfbe848d9f79644555b073da218dd73ad443867b1ae0cb8"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "8bf071fe24d08113585da13a6d0bf4bc311d2610e0840425a0cdbd5189e07fd7"
+    },
+    {
+      "path": "sdk/ontology/objects/BookingAuthorityGrant.ts",
+      "sha256": "039b786ce80dbeb5da07df0ede2ba062e5608c1becc80f501ca3b0055318897e"
+    },
+    {
+      "path": "sdk/ontology/objects/ConsumerProtectionScope.ts",
+      "sha256": "f288baee47b5d0851ec7785feafaeb6cb15bd17bd6d8ec48dcb3084864fb8945"
+    },
+    {
+      "path": "sdk/ontology/objects/FareSettlementProposal.ts",
+      "sha256": "bf482502089639032a3a30073d69b8e4e98679211ec6ec9edb1ca600c7b00c28"
+    },
+    {
+      "path": "sdk/ontology/objects/ItineraryRecord.ts",
+      "sha256": "d806db6f0cd809be950dd6d629df5d87cc9d4aa2ced9f740967426a4e9fac425"
+    },
+    {
+      "path": "sdk/ontology/objects/ReconciliationRecord.ts",
+      "sha256": "80f8aff3a857ea40f19e4c084b19e774e481b6f5686de526873f3dc99ea23b8e"
+    },
+    {
+      "path": "sdk/ontology/objects/TravelerProfile.ts",
+      "sha256": "6671c24dd663b5b44b805ebc27b8418832eec1845faad7fe62d8869dfb3d6289"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
