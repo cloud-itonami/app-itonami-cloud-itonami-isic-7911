@@ -1,8 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { TravelerProfile } from './TravelerProfile.js';
-import type { ConsumerProtectionScope } from './ConsumerProtectionScope.js';
+import type { Isic7911SchemeEntry } from './Isic7911SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -16,32 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace BookingAuthorityGrant {
+export namespace Isic7911Receipt {
   export type PropertyKeys =
-    | 'agentId'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'grantedAt'
-    | 'revoked'
-    | 'scopeLevel'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly coveredTravelers: TravelerProfile.ObjectSet;
-    readonly protectionScope: $SingleLinkAccessor<ConsumerProtectionScope>;
+    readonly schemeEntry: $SingleLinkAccessor<Isic7911SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AgentId'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly agentId: $PropType['string'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -57,12 +58,6 @@ export namespace BookingAuthorityGrant {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -75,21 +70,39 @@ export namespace BookingAuthorityGrant {
     /**
      *   property status: active
      *
-     *   display name: 'GrantedAt'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly grantedAt: $PropType['timestamp'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'Revoked'
+     *   display name: 'ReceiptId'
      */
-    readonly revoked: $PropType['boolean'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'ScopeLevel'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly scopeLevel: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'RootCid'
+     */
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -102,38 +115,44 @@ export namespace BookingAuthorityGrant {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<BookingAuthorityGrant, BookingAuthorityGrant.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic7911Receipt, Isic7911Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof BookingAuthorityGrant.Props = keyof BookingAuthorityGrant.Props,
-  > = $Osdk.Instance<BookingAuthorityGrant, OPTIONS, K>;
+    K extends keyof Isic7911Receipt.Props = keyof Isic7911Receipt.Props,
+  > = $Osdk.Instance<Isic7911Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof BookingAuthorityGrant.Props = keyof BookingAuthorityGrant.Props,
+    K extends keyof Isic7911Receipt.Props = keyof Isic7911Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface BookingAuthorityGrant extends $ObjectTypeDefinition {
+export interface Isic7911Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'BookingAuthorityGrant';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic7911Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: BookingAuthorityGrant.ObjectSet;
-    props: BookingAuthorityGrant.Props;
-    linksType: BookingAuthorityGrant.Links;
-    strictProps: BookingAuthorityGrant.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'BookingAuthorityGrant';
-    description: 'Authorization record granting a qualified agency agent the authority to execute bookings on behalf of a traveler.';
-    displayName: 'Booking Authority Grant';
+    objectSet: Isic7911Receipt.ObjectSet;
+    props: Isic7911Receipt.Props;
+    linksType: Isic7911Receipt.Links;
+    strictProps: Isic7911Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic7911Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-7911.';
+    displayName: 'ISIC-7911 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -141,25 +160,24 @@ export interface BookingAuthorityGrant extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      coveredTravelers: $ObjectMetadata.Link<TravelerProfile, true>;
-      protectionScope: $ObjectMetadata.Link<ConsumerProtectionScope, false>;
+      schemeEntry: $ObjectMetadata.Link<Isic7911SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AgentId'
+       *   display name: 'CanonicalTargetId'
        */
-      agentId: $PropertyDef<'string', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -175,12 +193,6 @@ export interface BookingAuthorityGrant extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -193,21 +205,39 @@ export interface BookingAuthorityGrant extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'GrantedAt'
+       *   display name: 'OntologyVerificationState'
        */
-      grantedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Revoked'
+       *   display name: 'ReceiptId'
        */
-      revoked: $PropertyDef<'boolean', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ScopeLevel'
+       *   display name: 'RepositoryAnchorId'
        */
-      scopeLevel: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'RootCid'
+       */
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -220,22 +250,28 @@ export interface BookingAuthorityGrant extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.BookingAuthorityGrant';
+    rid: 'ri.Isic7911Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const BookingAuthorityGrant = {
+export const Isic7911Receipt = {
   type: 'object',
-  apiName: 'BookingAuthorityGrant',
+  apiName: 'Isic7911Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.BookingAuthorityGrant',
+    rid: 'ri.Isic7911Receipt',
   },
-} satisfies BookingAuthorityGrant & { internalDoNotUseMetadata: { rid: string } } as BookingAuthorityGrant;
+} satisfies Isic7911Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic7911Receipt;
