@@ -1,6 +1,6 @@
-export { BookingAuthorityGrant } from './objects/BookingAuthorityGrant.js';
-export { ConsumerProtectionScope } from './objects/ConsumerProtectionScope.js';
-export { FareSettlementProposal } from './objects/FareSettlementProposal.js';
-export { ItineraryRecord } from './objects/ItineraryRecord.js';
-export { ReconciliationRecord } from './objects/ReconciliationRecord.js';
-export { TravelerProfile } from './objects/TravelerProfile.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isic7911ConceptNode } from './objects/Isic7911ConceptNode.js';
+export { Isic7911CrosswalkEdge } from './objects/Isic7911CrosswalkEdge.js';
+export { Isic7911Receipt } from './objects/Isic7911Receipt.js';
+export { Isic7911SchemeEntry } from './objects/Isic7911SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
